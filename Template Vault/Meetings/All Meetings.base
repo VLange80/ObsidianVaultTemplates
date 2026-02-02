@@ -1,0 +1,16 @@
+properties:
+  file.name:
+    displayName: file
+  file.ctime:
+    displayName: created
+views:
+  - type: table
+    name: Table
+    filters:
+      and:
+        - file.folder == "Meetings"
+    order:
+      - file.name
+      - file.ctime
+    columnSize:
+      file.name: 153

@@ -1,0 +1,21 @@
+{
+  "palette": {
+    "seed": 6,
+    "selected": "adaptive-bright",
+    "custom": "e12729-f37324-f8cc1b-72b043-007f4e"
+  },
+  "mixColors": true,
+  "transition": true,
+  "accessibility": {
+    "highTextContrast": true
+  },
+  "knownTags": {
+    "daily_notes": 1,
+    "inbox": 2,
+    "meeting": 3,
+    "person": 4,
+    "weekly_notes": 5
+  },
+  "tagColors": {},
+  "_version": 4
+}

@@ -1,0 +1,52 @@
+{
+  "cascadeColors": true,
+  "colorBackground": false,
+  "palette": [
+    {
+      "id": "hAjjIidzue60V_iJAe5oM",
+      "name": "Red",
+      "value": "#ae0a0a"
+    },
+    {
+      "id": "1JLAq3rljsSkPJ9T5-GuQ",
+      "name": "Purple",
+      "value": "#850bb1"
+    },
+    {
+      "id": "DLXQLuDjvcfBD9xzBWZRo",
+      "name": "Blue",
+      "value": "#207cdf"
+    },
+    {
+      "id": "6USFrukTjDP5qEn3-rhdo",
+      "name": "Green",
+      "value": "#05bd08"
+    }
+  ],
+  "fileColors": [
+    {
+      "path": "Daily",
+      "color": "1JLAq3rljsSkPJ9T5-GuQ"
+    },
+    {
+      "path": "Weekly",
+      "color": "1JLAq3rljsSkPJ9T5-GuQ"
+    },
+    {
+      "path": "People",
+      "color": "6USFrukTjDP5qEn3-rhdo"
+    },
+    {
+      "path": "Meetings",
+      "color": "6USFrukTjDP5qEn3-rhdo"
+    },
+    {
+      "path": "00 - Meta",
+      "color": "hAjjIidzue60V_iJAe5oM"
+    },
+    {
+      "path": "00 - Meta/Templates",
+      "color": "DLXQLuDjvcfBD9xzBWZRo"
+    }
+  ]
+}
